@@ -1,6 +1,4 @@
 <script lang="ts">
-	import Logo from './Logo.svelte'
-	import { vars } from '#lib/styles/styles.css.ts'
 </script>
 
 <header>
@@ -8,11 +6,6 @@
 		<a href="/#reservations">Réservations</a>
 		<a href="/#contact">Contact</a>
 	</nav>
-
-	<figure style="background-color: {vars.colors.grey};">
-		<Logo />
-		<figcaption>Monthly Studio</figcaption>
-	</figure>
 </header>
 
 <style>
@@ -38,21 +31,6 @@
 		nav a {
 			font-size: 1.33rem;
 			padding: 1rem 0.25rem;
-		}
-	}
-
-	figure {
-		margin: 4rem 0 0;
-		padding: 16vw;
-	}
-
-	figcaption {
-		font-size: 0;
-	}
-
-	@media screen and (max-width: 888px) {
-		figure {
-			margin-top: 3rem;
 		}
 	}
 </style>

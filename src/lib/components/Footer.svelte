@@ -1,6 +1,12 @@
 <script lang="ts">
 	import { grid } from '#lib/styles/grid.css.ts'
+  import Logo from './Logo.svelte'
 </script>
+
+<figure>
+	<Logo />
+	<figcaption>Monthly Studio</figcaption>
+</figure>
 
 <footer id="contact" class={grid()}>
 	<nav>
@@ -45,6 +51,25 @@
 </footer>
 
 <style>
+
+figure {
+	/* margin: 4rem 0 0; */
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 10vw;
+}
+
+	figcaption {
+		font-size: 0;
+	}
+
+	@media screen and (max-width: 888px) {
+		figure {
+			margin-top: 3rem;
+		}
+	}
+
 	nav {
 		padding-bottom: 1rem;
 		border-bottom: 2px solid;

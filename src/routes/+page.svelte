@@ -71,7 +71,7 @@
 
 <figure class="studio">
 	<div>
-		<enhanced:img src={team} alt="Team Monthly Studio" sizes="(max-width: 900px) 100vw, 50vw" />
+		<enhanced:img src={team} alt="Team Monthly Studio" sizes="100vw" />
 		<Studio />
 	</div>
 	<figcaption>Monthly Studio</figcaption>
@@ -89,7 +89,7 @@
 			<center>
 				<a {href} onclick={() => click(name)} rel="external" target="_blank" aria-label={`Prendre un rendez-vous avec ${name}`}>
 					<figure>
-						<enhanced:img src={photo} alt={name} sizes="(max-width: 900px) 100vw, 50vw" title={name} />
+						<enhanced:img src={photo} alt={name} sizes="(max-width: 888px) 100vw, 25vw" title={name} />
 					</figure>
 				</a>
 				<h4>{name}</h4>
